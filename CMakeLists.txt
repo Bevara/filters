@@ -75,6 +75,7 @@ set(filters
   libg711
   libalac
   libfdkaac
+  libmpeghdec
   libgsm
   libsbc
   libtta
