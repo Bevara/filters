@@ -289,3 +289,6 @@
 [submodule "libmpeghdec"]
 	path = libmpeghdec
 	url = https://github.com/Bevara/libmpeghdec.git
+[submodule "libvgmstream"]
+	path = libvgmstream
+	url = https://github.com/Bevara/libvgmstream.git
