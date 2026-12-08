@@ -280,3 +280,6 @@
 [submodule "libdav2d"]
 	path = libdav2d
 	url = https://github.com/Bevara/libdav2d.git
+[submodule "libsndfile"]
+	path = libsndfile
+	url = https://github.com/Bevara/libsndfile.git

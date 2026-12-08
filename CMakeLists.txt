@@ -78,6 +78,7 @@ set(filters
   libsbc
   libtta
   liblc3
+  libsndfile
   libcodec2
   libuavs3d
   libdavs2

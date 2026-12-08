@@ -412,3 +412,7 @@ cp $source_path/third_parties/jpeg-9e/jpeglib.h $source_path/third_parties/jpeg-
    $source_path/third_parties/jpeg-9e/jerror.h $source_path/libmng/include/ 2>/dev/null
 cp $build_path/third_parties/libjpeg/jconfig.h $source_path/libmng/include/ 2>/dev/null
 cp $build_path/third_parties/libmng/config.h $source_path/libmng/include/ 2>/dev/null
+
+echo "Updating lib for filter libsndfile"
+copy_lib $build_path/third_parties/libsndfile libsndfile.a $source_path/libsndfile/lib/
+cp $source_path/third_parties/libsndfile/include/sndfile.h $source_path/libsndfile/include/ 2>/dev/null
