@@ -78,6 +78,7 @@ set(filters
   libmpeghdec
   libvgmstream
   libg722
+  libhap
   libgsm
   libsbc
   libtta

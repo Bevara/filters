@@ -295,3 +295,6 @@
 [submodule "libg722"]
 	path = libg722
 	url = https://github.com/Bevara/libg722.git
+[submodule "libhap"]
+	path = libhap
+	url = https://github.com/Bevara/libhap.git

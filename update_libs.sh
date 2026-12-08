@@ -322,6 +322,12 @@ copy_lib $build_path/third_parties/vgmstream libvgmstream.a $source_path/libvgms
 echo "Updating lib for filter libg722"
 copy_lib $build_path/third_parties/libg722 libg722.a $source_path/libg722/lib/
 
+echo "Updating lib for filter libhap"
+copy_lib $build_path/third_parties/hap libhap.a $source_path/libhap/lib/
+copy_lib $build_path/third_parties/snappy libsnappy.a $source_path/libhap/lib/
+cp $source_path/third_parties/hap/source/hap.h $source_path/libhap/include/hap/ 2>/dev/null
+cp $source_path/third_parties/bcdec/bcdec.h $source_path/libhap/include/hap/ 2>/dev/null
+
 echo "Updating lib for filter libuavs3d"
 copy_lib $build_path/third_parties/uavs3d/source libuavs3d.a $source_path/libuavs3d/lib/
 
