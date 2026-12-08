@@ -283,3 +283,6 @@
 [submodule "libsndfile"]
 	path = libsndfile
 	url = https://github.com/Bevara/libsndfile.git
+[submodule "libfdkaac"]
+	path = libfdkaac
+	url = https://github.com/Bevara/libfdkaac.git

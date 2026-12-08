@@ -313,6 +313,8 @@ copy_lib $build_path/third_parties/codec2 libcodec2.a $source_path/libcodec2/lib
 
 echo "Updating lib for filter libalac"
 copy_lib $build_path/third_parties/alac libalac.a $source_path/libalac/lib/
+echo "Updating lib for filter libfdkaac"
+copy_lib $build_path/third_parties/fdk-aac libfdk-aac.a $source_path/libfdkaac/lib/
 
 echo "Updating lib for filter libuavs3d"
 copy_lib $build_path/third_parties/uavs3d/source libuavs3d.a $source_path/libuavs3d/lib/

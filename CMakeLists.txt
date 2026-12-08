@@ -74,6 +74,7 @@ set(filters
   libspeex
   libg711
   libalac
+  libfdkaac
   libgsm
   libsbc
   libtta
