@@ -292,3 +292,6 @@
 [submodule "libvgmstream"]
 	path = libvgmstream
 	url = https://github.com/Bevara/libvgmstream.git
+[submodule "libg722"]
+	path = libg722
+	url = https://github.com/Bevara/libg722.git

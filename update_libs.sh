@@ -319,6 +319,8 @@ echo "Updating lib for filter libmpeghdec"
 copy_lib $build_path/third_parties/mpeghdec libmpeghdec.a $source_path/libmpeghdec/lib/
 echo "Updating lib for filter libvgmstream"
 copy_lib $build_path/third_parties/vgmstream libvgmstream.a $source_path/libvgmstream/lib/
+echo "Updating lib for filter libg722"
+copy_lib $build_path/third_parties/libg722 libg722.a $source_path/libg722/lib/
 
 echo "Updating lib for filter libuavs3d"
 copy_lib $build_path/third_parties/uavs3d/source libuavs3d.a $source_path/libuavs3d/lib/
