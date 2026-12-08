@@ -80,6 +80,7 @@ set(filters
   libg722
   libhap
   libcineform
+  libjpegxs
   libgsm
   libsbc
   libtta

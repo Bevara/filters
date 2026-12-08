@@ -301,3 +301,6 @@
 [submodule "libcineform"]
 	path = libcineform
 	url = https://github.com/Bevara/libcineform.git
+[submodule "libjpegxs"]
+	path = libjpegxs
+	url = https://github.com/Bevara/libjpegxs.git

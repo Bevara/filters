@@ -334,6 +334,12 @@ for h in CFHDDecoder.h CFHDError.h CFHDTypes.h CFHDMetadata.h CFHDSampleHeader.h
   cp $source_path/third_parties/cineform-sdk/Common/$h $source_path/libcineform/include/cineform/ 2>/dev/null
 done
 
+echo "Updating lib for filter libjpegxs"
+copy_lib $build_path/third_parties/svt-jpeg-xs libSvtJpegxs.a $source_path/libjpegxs/lib/
+for h in SvtJpegxs.h SvtJpegxsDec.h; do
+  cp $source_path/third_parties/svt-jpeg-xs/Source/API/$h $source_path/libjpegxs/include/svt-jpegxs/ 2>/dev/null
+done
+
 echo "Updating lib for filter libuavs3d"
 copy_lib $build_path/third_parties/uavs3d/source libuavs3d.a $source_path/libuavs3d/lib/
 
