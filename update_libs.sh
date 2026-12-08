@@ -328,6 +328,12 @@ copy_lib $build_path/third_parties/snappy libsnappy.a $source_path/libhap/lib/
 cp $source_path/third_parties/hap/source/hap.h $source_path/libhap/include/hap/ 2>/dev/null
 cp $source_path/third_parties/bcdec/bcdec.h $source_path/libhap/include/hap/ 2>/dev/null
 
+echo "Updating lib for filter libcineform"
+copy_lib $build_path/third_parties/cineform-sdk libCFHDDecoderStatic.a $source_path/libcineform/lib/
+for h in CFHDDecoder.h CFHDError.h CFHDTypes.h CFHDMetadata.h CFHDSampleHeader.h CFHDAllocator.h CFHDMetadataTags.h; do
+  cp $source_path/third_parties/cineform-sdk/Common/$h $source_path/libcineform/include/cineform/ 2>/dev/null
+done
+
 echo "Updating lib for filter libuavs3d"
 copy_lib $build_path/third_parties/uavs3d/source libuavs3d.a $source_path/libuavs3d/lib/
 

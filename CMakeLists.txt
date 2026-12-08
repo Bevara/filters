@@ -79,6 +79,7 @@ set(filters
   libvgmstream
   libg722
   libhap
+  libcineform
   libgsm
   libsbc
   libtta

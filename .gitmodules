@@ -298,3 +298,6 @@
 [submodule "libhap"]
 	path = libhap
 	url = https://github.com/Bevara/libhap.git
+[submodule "libcineform"]
+	path = libcineform
+	url = https://github.com/Bevara/libcineform.git
