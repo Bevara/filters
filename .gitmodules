@@ -304,3 +304,6 @@
 [submodule "libjpegxs"]
 	path = libjpegxs
 	url = https://github.com/Bevara/libjpegxs.git
+[submodule "liblcevc"]
+	path = liblcevc
+	url = https://github.com/Bevara/liblcevc.git

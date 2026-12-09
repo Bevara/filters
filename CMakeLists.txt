@@ -81,6 +81,7 @@ set(filters
   libhap
   libcineform
   libjpegxs
+  liblcevc
   libgsm
   libsbc
   libtta

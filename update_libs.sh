@@ -340,6 +340,18 @@ for h in SvtJpegxs.h SvtJpegxsDec.h; do
   cp $source_path/third_parties/svt-jpeg-xs/Source/API/$h $source_path/libjpegxs/include/svt-jpegxs/ 2>/dev/null
 done
 
+echo "Updating libs for filter liblcevc"
+for l in api api_utility pipeline_cpu pipeline pixel_processing enhancement extract common; do
+  copy_lib $build_path/third_parties/LCEVCdec liblcevc_dec_$l.a $source_path/liblcevc/lib/
+done
+cp $source_path/third_parties/LCEVCdec/src/api/include/LCEVC/lcevc_dec.h $source_path/liblcevc/include/LCEVC/
+cp $source_path/third_parties/LCEVCdec/include/LCEVC/api_defs.h $source_path/liblcevc/include/LCEVC/
+cp $source_path/third_parties/LCEVCdec/src/extract/include/LCEVC/extract/extract.h $source_path/liblcevc/include/LCEVC/extract/
+# ffmpeg-lcevc: built by hand (see build_thirdparties.sh); its public headers
+# come from "make install-headers", not from the source tree
+# cp $build_path/third_parties/ffmpeg-lcevc/libavcodec/libavcodec.a $source_path/liblcevc/lib/
+# cp $build_path/third_parties/ffmpeg-lcevc/libavutil/libavutil.a $source_path/liblcevc/lib/
+
 echo "Updating lib for filter libuavs3d"
 copy_lib $build_path/third_parties/uavs3d/source libuavs3d.a $source_path/libuavs3d/lib/
 
