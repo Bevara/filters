@@ -454,3 +454,7 @@ cp $build_path/third_parties/libmng/config.h $source_path/libmng/include/ 2>/dev
 echo "Updating lib for filter libsndfile"
 copy_lib $build_path/third_parties/libsndfile libsndfile.a $source_path/libsndfile/lib/
 cp $source_path/third_parties/libsndfile/include/sndfile.h $source_path/libsndfile/include/ 2>/dev/null
+
+echo "Updating lib for filter libsmacker"
+copy_lib $build_path/third_parties/libsmacker libsmacker.a $source_path/libsmacker/lib/
+cp $source_path/third_parties/libsmacker/smacker.h $source_path/libsmacker/include/libsmacker/ 2>/dev/null

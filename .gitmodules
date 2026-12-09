@@ -307,3 +307,6 @@
 [submodule "liblcevc"]
 	path = liblcevc
 	url = https://github.com/Bevara/liblcevc.git
+[submodule "libsmacker"]
+	path = libsmacker
+	url = https://github.com/Bevara/libsmacker.git
