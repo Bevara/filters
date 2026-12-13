@@ -78,6 +78,7 @@ set(filters
   libmpeghdec
   libvgmstream
   libwma
+  rmdmx
   libg722
   libhap
   libcineform

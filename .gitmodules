@@ -313,3 +313,6 @@
 [submodule "libwma"]
 	path = libwma
 	url = https://github.com/Bevara/libwma.git
+[submodule "rmdmx"]
+	path = rmdmx
+	url = https://github.com/Bevara/rmdmx.git
