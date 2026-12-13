@@ -458,3 +458,6 @@ cp $source_path/third_parties/libsndfile/include/sndfile.h $source_path/libsndfi
 echo "Updating lib for filter libsmacker"
 copy_lib $build_path/third_parties/libsmacker libsmacker.a $source_path/libsmacker/lib/
 cp $source_path/third_parties/libsmacker/smacker.h $source_path/libsmacker/include/libsmacker/ 2>/dev/null
+
+echo "Updating lib for filter libwma"
+copy_lib $build_path/third_parties/rockbox-wma librbwma.a $source_path/libwma/lib/

@@ -310,3 +310,6 @@
 [submodule "libsmacker"]
 	path = libsmacker
 	url = https://github.com/Bevara/libsmacker.git
+[submodule "libwma"]
+	path = libwma
+	url = https://github.com/Bevara/libwma.git
