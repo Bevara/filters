@@ -316,3 +316,6 @@
 [submodule "rmdmx"]
 	path = rmdmx
 	url = https://github.com/Bevara/rmdmx.git
+[submodule "libexr"]
+	path = libexr
+	url = https://github.com/Bevara/libexr.git

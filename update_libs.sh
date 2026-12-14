@@ -461,3 +461,10 @@ cp $source_path/third_parties/libsmacker/smacker.h $source_path/libsmacker/inclu
 
 echo "Updating lib for filter libwma"
 copy_lib $build_path/third_parties/rockbox-wma librbwma.a $source_path/libwma/lib/
+
+echo "Updating lib for filter libexr"
+copy_lib $build_path/third_parties/openexr libOpenEXRCore-3_5.a $source_path/libexr/lib/
+cp $source_path/third_parties/openexr/src/lib/OpenEXRCore/openexr*.h $source_path/libexr/include/ 2>/dev/null
+cp $build_path/third_parties/openexr/cmake/OpenEXRConfig.h $build_path/third_parties/openexr/cmake/IlmThreadConfig.h $source_path/libexr/include/ 2>/dev/null
+mkdir -p $source_path/libexr/include/Imath
+cp $build_path/third_parties/openexr/OpenEXR_ImathIncludeCompat/Imath/ImathConfig.h $source_path/libexr/include/Imath/ 2>/dev/null
