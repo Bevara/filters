@@ -468,3 +468,8 @@ cp $source_path/third_parties/openexr/src/lib/OpenEXRCore/openexr*.h $source_pat
 cp $build_path/third_parties/openexr/cmake/OpenEXRConfig.h $build_path/third_parties/openexr/cmake/IlmThreadConfig.h $source_path/libexr/include/ 2>/dev/null
 mkdir -p $source_path/libexr/include/Imath
 cp $build_path/third_parties/openexr/OpenEXR_ImathIncludeCompat/Imath/ImathConfig.h $source_path/libexr/include/Imath/ 2>/dev/null
+
+echo "Updating lib for filter libbasis"
+copy_lib $build_path/third_parties/basis_universal libbasisu_transcoder.a $source_path/libbasis/lib/
+mkdir -p $source_path/libbasis/include/basisu
+cp $source_path/third_parties/basis_universal/transcoder/*.h $source_path/third_parties/basis_universal/transcoder/*.inl $source_path/libbasis/include/basisu/ 2>/dev/null

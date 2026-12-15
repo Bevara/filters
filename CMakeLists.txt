@@ -80,6 +80,7 @@ set(filters
   libwma
   rmdmx
   libexr
+  libbasis
   libg722
   libhap
   libcineform

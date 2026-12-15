@@ -319,3 +319,6 @@
 [submodule "libexr"]
 	path = libexr
 	url = https://github.com/Bevara/libexr.git
+[submodule "libbasis"]
+	path = libbasis
+	url = https://github.com/Bevara/libbasis.git
