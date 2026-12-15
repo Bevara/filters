@@ -473,3 +473,8 @@ echo "Updating lib for filter libbasis"
 copy_lib $build_path/third_parties/basis_universal libbasisu_transcoder.a $source_path/libbasis/lib/
 mkdir -p $source_path/libbasis/include/basisu
 cp $source_path/third_parties/basis_universal/transcoder/*.h $source_path/third_parties/basis_universal/transcoder/*.inl $source_path/libbasis/include/basisu/ 2>/dev/null
+
+echo "Updating lib for filter libdsd"
+copy_lib $build_path/third_parties/dsd2pcm libdsd2pcm.a $source_path/libdsd/lib/
+mkdir -p $source_path/libdsd/include/dsd2pcm
+cp $source_path/third_parties/dsd2pcm/dsd2pcm.h $source_path/libdsd/include/dsd2pcm/ 2>/dev/null

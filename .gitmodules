@@ -322,3 +322,6 @@
 [submodule "libbasis"]
 	path = libbasis
 	url = https://github.com/Bevara/libbasis.git
+[submodule "libdsd"]
+	path = libdsd
+	url = https://github.com/Bevara/libdsd.git

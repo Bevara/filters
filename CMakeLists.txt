@@ -81,6 +81,7 @@ set(filters
   rmdmx
   libexr
   libbasis
+  libdsd
   libg722
   libhap
   libcineform
