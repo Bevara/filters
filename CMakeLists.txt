@@ -86,6 +86,7 @@ set(filters
   libdv
   simplevid
   flic
+  libcdr
   prores
   libg722
   libhap

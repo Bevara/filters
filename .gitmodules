@@ -340,3 +340,6 @@
 [submodule "prores"]
 	path = prores
 	url = https://github.com/Bevara/prores.git
+[submodule "libcdr"]
+	path = libcdr
+	url = https://github.com/Bevara/libcdr.git

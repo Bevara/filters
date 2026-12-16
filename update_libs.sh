@@ -483,3 +483,15 @@ echo "Updating lib for filter libdv"
 copy_lib $build_path/third_parties/libdv libdv.a $source_path/libdv/lib/
 mkdir -p $source_path/libdv/include/libdv
 cp $source_path/third_parties/libdv-1.0.0/libdv/dv.h $source_path/third_parties/libdv-1.0.0/libdv/dv_types.h $source_path/libdv/include/libdv/ 2>/dev/null
+
+echo "Updating lib for filter libcdr"
+for lib in libcdr liblunasvg libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/libcdr/lib/
+done
+mkdir -p $source_path/libcdr/include/libcdr $source_path/libcdr/include/librevenge $source_path/libcdr/include/librevenge-stream $source_path/libcdr/include/lunasvg
+cp $source_path/third_parties/libcdr/inc/libcdr/*.h $source_path/libcdr/include/libcdr/ 2>/dev/null
+cp $source_path/third_parties/librevenge/inc/librevenge/*.h $source_path/libcdr/include/librevenge/ 2>/dev/null
+cp $source_path/third_parties/librevenge/inc/librevenge-stream/*.h $source_path/libcdr/include/librevenge-stream/ 2>/dev/null
+cp $source_path/third_parties/lunasvg/include/lunasvg.h $source_path/third_parties/lunasvg/plutovg/include/plutovg.h $source_path/libcdr/include/lunasvg/ 2>/dev/null
+# the C++ library of these archives is std::_BV (see build_thirdparties.sh)
+sed 's/_LIBCPP_ABI_NAMESPACE __2/_LIBCPP_ABI_NAMESPACE _BV/' $source_path/third_parties/emsdk/upstream/emscripten/cache/sysroot/include/c++/v1/__config_site > $source_path/libcdr/include/__config_site
