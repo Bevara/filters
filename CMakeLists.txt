@@ -79,6 +79,7 @@ set(filters
   libvgmstream
   libwma
   rmdmx
+  mpegdmx
   libexr
   libbasis
   libdsd

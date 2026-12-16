@@ -325,3 +325,6 @@
 [submodule "libdsd"]
 	path = libdsd
 	url = https://github.com/Bevara/libdsd.git
+[submodule "mpegdmx"]
+	path = mpegdmx
+	url = https://github.com/Bevara/mpegdmx.git
