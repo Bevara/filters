@@ -478,3 +478,8 @@ echo "Updating lib for filter libdsd"
 copy_lib $build_path/third_parties/dsd2pcm libdsd2pcm.a $source_path/libdsd/lib/
 mkdir -p $source_path/libdsd/include/dsd2pcm
 cp $source_path/third_parties/dsd2pcm/dsd2pcm.h $source_path/libdsd/include/dsd2pcm/ 2>/dev/null
+
+echo "Updating lib for filter libdv"
+copy_lib $build_path/third_parties/libdv libdv.a $source_path/libdv/lib/
+mkdir -p $source_path/libdv/include/libdv
+cp $source_path/third_parties/libdv-1.0.0/libdv/dv.h $source_path/third_parties/libdv-1.0.0/libdv/dv_types.h $source_path/libdv/include/libdv/ 2>/dev/null

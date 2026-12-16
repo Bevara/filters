@@ -328,3 +328,9 @@
 [submodule "mpegdmx"]
 	path = mpegdmx
 	url = https://github.com/Bevara/mpegdmx.git
+[submodule "libdv"]
+	path = libdv
+	url = https://github.com/Bevara/libdv.git
+[submodule "simplevid"]
+	path = simplevid
+	url = https://github.com/Bevara/simplevid.git

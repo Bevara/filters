@@ -83,6 +83,8 @@ set(filters
   libexr
   libbasis
   libdsd
+  libdv
+  simplevid
   libg722
   libhap
   libcineform
