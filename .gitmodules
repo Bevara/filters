@@ -334,3 +334,9 @@
 [submodule "simplevid"]
 	path = simplevid
 	url = https://github.com/Bevara/simplevid.git
+[submodule "flic"]
+	path = flic
+	url = https://github.com/Bevara/flic.git
+[submodule "prores"]
+	path = prores
+	url = https://github.com/Bevara/prores.git
