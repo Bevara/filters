@@ -495,3 +495,17 @@ cp $source_path/third_parties/librevenge/inc/librevenge-stream/*.h $source_path/
 cp $source_path/third_parties/lunasvg/include/lunasvg.h $source_path/third_parties/lunasvg/plutovg/include/plutovg.h $source_path/libcdr/include/lunasvg/ 2>/dev/null
 # the C++ library of these archives is std::_BV (see build_thirdparties.sh)
 sed 's/_LIBCPP_ABI_NAMESPACE __2/_LIBCPP_ABI_NAMESPACE _BV/' $source_path/third_parties/emsdk/upstream/emscripten/cache/sysroot/include/c++/v1/__config_site > $source_path/libcdr/include/__config_site
+
+echo "Updating lib for filter libmupdf"
+for lib in libmupdf libmupdf-third libruntime; do
+  copy_lib $build_path/third_parties/mupdf $lib.a $source_path/libmupdf/lib/
+done
+rm -rf $source_path/libmupdf/include/mupdf
+mkdir -p $source_path/libmupdf/include/mupdf/fitz
+cp $source_path/third_parties/mupdf/include/mupdf/fitz.h $source_path/third_parties/mupdf/include/mupdf/memento.h $source_path/libmupdf/include/mupdf/ 2>/dev/null
+cp $source_path/third_parties/mupdf/include/mupdf/fitz/*.h $source_path/libmupdf/include/mupdf/fitz/ 2>/dev/null
+# the JPEG XR pictures of XPS documents
+mkdir -p $source_path/libmupdf/include/jxrlib
+cp $source_path/libjxr/lib/libjpegxr.a $source_path/libmupdf/lib/ 2>/dev/null
+cp $source_path/libjxr/lib/libjxrglue.a $source_path/libmupdf/lib/ 2>/dev/null
+cp $source_path/libjxr/include/*.h $source_path/libmupdf/include/jxrlib/ 2>/dev/null
