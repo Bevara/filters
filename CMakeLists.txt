@@ -66,6 +66,7 @@ set(filters
   libmng
   libdjvu
   libmupdf
+  libjpegxt
   libjxr
   libpgf
   libpsd

@@ -416,6 +416,17 @@ echo "Updating lib for filter libjxr"
 copy_lib $build_path/third_parties/jxrlib libjpegxr.a $source_path/libjxr/lib/
 copy_lib $build_path/third_parties/jxrlib libjxrglue.a $source_path/libjxr/lib/
 
+echo "Updating lib for filter libjpegxt"
+copy_lib $build_path/third_parties/libjpeg-xt libjpeg.a $source_path/libjpegxt/lib/
+# setjmp/longjmp with wasm exceptions, and the dynamic_cast of libc++abi
+copy_lib $build_path/third_parties/libjpeg-xt libruntime.a $source_path/libjpegxt/lib/
+# the public headers, with the autoconfig.h written for emscripten
+for h in autoconfig.h config.h interface/hooks.hpp interface/jpeg.hpp interface/jpgtypes.hpp interface/parameters.hpp \
+         interface/tagitem.hpp interface/types.hpp std/math.hpp tools/traits.hpp; do
+  mkdir -p $(dirname $source_path/libjpegxt/include/jpeg-xt/$h)
+  cp $build_path/third_parties/libjpeg-xt/src/$h $source_path/libjpegxt/include/jpeg-xt/$h
+done
+
 echo "Updating lib for filter libpgf"
 copy_lib $build_path/third_parties/pgf libpgf.a $source_path/libpgf/lib/
 

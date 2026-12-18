@@ -343,3 +343,6 @@
 [submodule "libcdr"]
 	path = libcdr
 	url = https://github.com/Bevara/libcdr.git
+[submodule "libjpegxt"]
+	path = libjpegxt
+	url = https://github.com/Bevara/libjpegxt.git
