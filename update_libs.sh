@@ -415,6 +415,8 @@ echo "Updating lib for filter libjxr"
 # codec; the filter links both.
 copy_lib $build_path/third_parties/jxrlib libjpegxr.a $source_path/libjxr/lib/
 copy_lib $build_path/third_parties/jxrlib libjxrglue.a $source_path/libjxr/lib/
+# setjmp/longjmp with wasm exceptions, for the asserts of jxrlib
+copy_lib $build_path/third_parties/jxrlib libruntime.a $source_path/libjxr/lib/
 
 echo "Updating lib for filter libjpegxt"
 copy_lib $build_path/third_parties/libjpeg-xt libjpeg.a $source_path/libjpegxt/lib/
@@ -469,6 +471,18 @@ cp $source_path/third_parties/libsndfile/include/sndfile.h $source_path/libsndfi
 echo "Updating lib for filter libsmacker"
 copy_lib $build_path/third_parties/libsmacker libsmacker.a $source_path/libsmacker/lib/
 cp $source_path/third_parties/libsmacker/smacker.h $source_path/libsmacker/include/libsmacker/ 2>/dev/null
+
+echo "Updating lib for filter apng"
+# the libpng16.a of libpng, unmodified: APNG is handled in the filter
+copy_lib $build_path/third_parties/libpng libpng16.a $source_path/apng/lib/
+
+echo "Updating lib for filter libfreeaptx"
+copy_lib $build_path/third_parties/libfreeaptx libfreeaptx.a $source_path/libfreeaptx/lib/
+cp $source_path/third_parties/libfreeaptx/freeaptx.h $source_path/libfreeaptx/include/libfreeaptx/ 2>/dev/null
+
+echo "Updating lib for filter libbcg729"
+copy_lib $build_path/third_parties/bcg729 libbcg729.a $source_path/libbcg729/lib/
+cp $source_path/third_parties/bcg729/include/bcg729/decoder.h $source_path/libbcg729/include/bcg729/ 2>/dev/null
 
 echo "Updating lib for filter libwma"
 copy_lib $build_path/third_parties/rockbox-wma librbwma.a $source_path/libwma/lib/

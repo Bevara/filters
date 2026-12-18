@@ -346,3 +346,15 @@
 [submodule "libjpegxt"]
 	path = libjpegxt
 	url = https://github.com/Bevara/libjpegxt.git
+[submodule "apng"]
+	path = apng
+	url = https://github.com/Bevara/apng.git
+[submodule "libfreeaptx"]
+	path = libfreeaptx
+	url = https://github.com/Bevara/libfreeaptx.git
+[submodule "libbcg729"]
+	path = libbcg729
+	url = https://github.com/Bevara/libbcg729.git
+[submodule "libvox"]
+	path = libvox
+	url = https://github.com/Bevara/libvox.git

@@ -95,8 +95,11 @@ set(filters
   libjpegxs
   liblcevc
   libsmacker
+  apng
   libgsm
   libsbc
+  libfreeaptx
+  libbcg729
   libtta
   liblc3
   libsndfile
@@ -109,6 +112,7 @@ set(filters
   libilbc
   libsilk
   libisac
+  libvox
   rgbyuv
   btplay
   libbpg
