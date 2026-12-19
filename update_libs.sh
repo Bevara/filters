@@ -525,6 +525,9 @@ echo "Updating lib for filter libmupdf"
 for lib in libmupdf libmupdf-third libruntime; do
   copy_lib $build_path/third_parties/mupdf $lib.a $source_path/libmupdf/lib/
 done
+# the JPEG XR pictures of XPS: jxrlib, with jxrlib.patch, as the libjxr filter has it
+copy_lib $build_path/third_parties/jxrlib libjpegxr.a $source_path/libmupdf/lib/
+copy_lib $build_path/third_parties/jxrlib libjxrglue.a $source_path/libmupdf/lib/
 rm -rf $source_path/libmupdf/include/mupdf
 mkdir -p $source_path/libmupdf/include/mupdf/fitz
 cp $source_path/third_parties/mupdf/include/mupdf/fitz.h $source_path/third_parties/mupdf/include/mupdf/memento.h $source_path/libmupdf/include/mupdf/ 2>/dev/null
