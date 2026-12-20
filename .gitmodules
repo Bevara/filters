@@ -358,3 +358,9 @@
 [submodule "libvox"]
 	path = libvox
 	url = https://github.com/Bevara/libvox.git
+[submodule "dicom"]
+	path = dicom
+	url = https://github.com/Bevara/dicom.git
+[submodule "greywin"]
+	path = greywin
+	url = https://github.com/Bevara/greywin.git

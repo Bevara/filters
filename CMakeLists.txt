@@ -113,6 +113,8 @@ set(filters
   libsilk
   libisac
   libvox
+  dicom
+  greywin
   rgbyuv
   btplay
   libbpg
