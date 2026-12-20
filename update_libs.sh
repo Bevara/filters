@@ -119,6 +119,12 @@ cp $build_path/third_parties/theora/lib/.libs/libtheora.a $source_path/theora/li
 echo "Updating lib for filter h264bsd"
 copy_lib $build_path/third_parties/h264bsd libh264bsd.a $source_path/h264bsd/lib/
 
+echo "Updating lib for filter edge264"
+copy_lib $build_path/third_parties/edge264 libedge264.a $source_path/edge264/lib/
+
+echo "Updating lib for filter openh264"
+copy_lib $build_path/third_parties/openh264 libopenh264dec.a $source_path/openh264/lib/
+
 # Note: qdbmp, rfpcm, bifsdec, avidmx, webmdmx and avif deliberately have no
 # entry here - their CMakeLists.txt link no prebuilt static lib at all
 # (e.g. webmdmx compiles a vendored nestegg.c directly as filter source).

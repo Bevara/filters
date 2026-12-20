@@ -115,6 +115,8 @@ set(filters
   libvox
   dicom
   greywin
+  edge264
+  openh264
   rgbyuv
   btplay
   libbpg
