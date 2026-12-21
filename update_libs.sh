@@ -125,6 +125,14 @@ copy_lib $build_path/third_parties/edge264 libedge264.a $source_path/edge264/lib
 echo "Updating lib for filter openh264"
 copy_lib $build_path/third_parties/openh264 libopenh264dec.a $source_path/openh264/lib/
 
+echo "Updating lib for filter libarchive"
+copy_lib $build_path/third_parties/libarchive libarchive.a $source_path/libarchive/lib/
+copy_lib $build_path/third_parties/unarr libunarr.a $source_path/libarchive/lib/
+copy_lib $build_path/third_parties/xz liblzma.a $source_path/libarchive/lib/
+mkdir -p $source_path/libarchive/include/libarchive $source_path/libarchive/include/unarr
+cp $source_path/third_parties/libarchive/libarchive/archive.h $source_path/third_parties/libarchive/libarchive/archive_entry.h $source_path/libarchive/include/libarchive/ 2>/dev/null
+cp $build_path/third_parties/unarr/unarr.h $source_path/libarchive/include/unarr/ 2>/dev/null
+
 # Note: qdbmp, rfpcm, bifsdec, avidmx, webmdmx and avif deliberately have no
 # entry here - their CMakeLists.txt link no prebuilt static lib at all
 # (e.g. webmdmx compiles a vendored nestegg.c directly as filter source).

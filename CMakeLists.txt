@@ -115,6 +115,7 @@ set(filters
   libvox
   dicom
   greywin
+  libarchive
   edge264
   openh264
   rgbyuv
