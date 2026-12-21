@@ -373,3 +373,9 @@
 [submodule "libarchive"]
 	path = libarchive
 	url = https://github.com/Bevara/libarchive.git
+[submodule "dashin"]
+	path = dashin
+	url = https://github.com/Bevara/dashin.git
+[submodule "tileagg"]
+	path = tileagg
+	url = https://github.com/Bevara/tileagg.git
