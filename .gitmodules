@@ -394,3 +394,6 @@
 [submodule "nifti"]
 	path = nifti
 	url = https://github.com/Bevara/nifti.git
+[submodule "grib"]
+	path = grib
+	url = https://github.com/Bevara/grib.git

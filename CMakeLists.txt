@@ -74,6 +74,7 @@ set(filters
   mesh3d
   nifti
   geomap
+  grib
   lunasvg
   libxcf
   libspeex
