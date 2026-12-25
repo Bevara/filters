@@ -571,3 +571,22 @@ cp $source_path/third_parties/ufbx/ufbx.[ch] $source_path/mesh3d/include/ufbx/
 echo "Updating headers for filter geomap"
 mkdir -p $source_path/geomap/include/stb
 cp $source_path/third_parties/stb/stb_image.h $source_path/third_parties/stb/stb_truetype.h $source_path/geomap/include/stb/
+
+echo "Updating lib for filter scigrid"
+copy_lib $build_path/third_parties/hdf5 libhdf5.a $source_path/scigrid/lib/
+copy_lib $build_path/third_parties/libaec libaec.a $source_path/scigrid/lib/
+hdf5_src=$source_path/third_parties/hdf5-2.3.1
+mkdir -p $source_path/scigrid/include/hdf5
+cp $hdf5_src/src/{hdf5,H5public,H5version,H5api_adpt,H5Epubgen}.h $hdf5_src/src/H5*{public,develop}.h $hdf5_src/src/H5VL{connector,connector_passthru,native,passthru}.h \
+   $hdf5_src/src/H5FD{core,direct,family,hdfs,log,mirror,mpi,mpio,multi,onion,ros3,sec2,splitter,stdio}.h $hdf5_src/src/H5FDsubfiling/H5FD{ioc,subfiling}.h \
+   $build_path/third_parties/hdf5/src/H5pubconf.h $source_path/scigrid/include/hdf5/
+cp $hdf5_src/LICENSE $source_path/scigrid/lib/LICENSE.hdf5
+cp $source_path/third_parties/libaec-1.1.6/LICENSE.txt $source_path/scigrid/lib/LICENSE.libaec
+
+echo "Updating libs for filter grib"
+# the libopenjp2.a of openjpeg and the libaec.a of the HDF5 build, unmodified
+mkdir -p $source_path/grib/lib $source_path/grib/include/openjpeg $source_path/grib/include/libaec
+copy_lib $build_path/third_parties/openjpeg libopenjp2.a $source_path/grib/lib/
+copy_lib $build_path/third_parties/libaec libaec.a $source_path/grib/lib/
+cp $source_path/openjpeg/include/openjpeg.h $source_path/openjpeg/include/opj_config.h $source_path/openjpeg/include/opj_stdint.h $source_path/grib/include/openjpeg/
+cp $source_path/third_parties/libaec-1.1.6/include/libaec.h $source_path/grib/include/libaec/
