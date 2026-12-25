@@ -75,6 +75,7 @@ set(filters
   nifti
   verovio
   geomap
+  dxf
   grib
   scigrid
   lunasvg

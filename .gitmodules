@@ -403,3 +403,6 @@
 [submodule "verovio"]
 	path = verovio
 	url = https://github.com/Bevara/verovio.git
+[submodule "dxf"]
+	path = dxf
+	url = https://github.com/Bevara/dxf.git
