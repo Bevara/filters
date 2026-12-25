@@ -397,3 +397,6 @@
 [submodule "grib"]
 	path = grib
 	url = https://github.com/Bevara/grib.git
+[submodule "scigrid"]
+	path = scigrid
+	url = https://github.com/Bevara/scigrid.git

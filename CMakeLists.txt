@@ -75,6 +75,7 @@ set(filters
   nifti
   geomap
   grib
+  scigrid
   lunasvg
   libxcf
   libspeex
