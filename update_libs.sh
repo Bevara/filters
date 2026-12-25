@@ -590,3 +590,16 @@ copy_lib $build_path/third_parties/openjpeg libopenjp2.a $source_path/grib/lib/
 copy_lib $build_path/third_parties/libaec libaec.a $source_path/grib/lib/
 cp $source_path/openjpeg/include/openjpeg.h $source_path/openjpeg/include/opj_config.h $source_path/openjpeg/include/opj_stdint.h $source_path/grib/include/openjpeg/
 cp $source_path/third_parties/libaec-1.1.6/include/libaec.h $source_path/grib/include/libaec/
+
+echo "Updating lib for filter verovio"
+# (lunasvg and the runtime are those of libcdr, on the same C++ library)
+copy_lib $build_path/third_parties/verovio libverovio.a $source_path/verovio/lib/
+for lib in liblunasvg libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/verovio/lib/
+done
+verovio_src=$source_path/third_parties/verovio-version-6.5.0
+mkdir -p $source_path/verovio/include/verovio $source_path/verovio/include/lunasvg $source_path/verovio/fonts
+cp $verovio_src/tools/c_wrapper.h $verovio_src/external/pugixml/src/pugixml.hpp $verovio_src/external/pugixml/src/pugiconfig.hpp $source_path/verovio/include/verovio/
+cp $source_path/third_parties/lunasvg/include/lunasvg.h $source_path/third_parties/lunasvg/plutovg/include/plutovg.h $source_path/verovio/include/lunasvg/
+cp $source_path/libcdr/include/__config_site $source_path/verovio/include/__config_site
+cp $verovio_src/data/fonts/{Leipzig,Bravura}{.woff2,_metadata.json} $verovio_src/data/fonts/Tinos-*.woff2 $verovio_src/data/tuning-glyphnames.json $source_path/verovio/fonts/
