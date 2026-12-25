@@ -567,3 +567,7 @@ cp $source_path/third_parties/cgltf/cgltf.h $source_path/mesh3d/include/cgltf/
 cp $source_path/third_parties/stb/stb_image.h $source_path/mesh3d/include/stb/
 mkdir -p $source_path/mesh3d/include/ufbx
 cp $source_path/third_parties/ufbx/ufbx.[ch] $source_path/mesh3d/include/ufbx/
+
+echo "Updating headers for filter geomap"
+mkdir -p $source_path/geomap/include/stb
+cp $source_path/third_parties/stb/stb_image.h $source_path/third_parties/stb/stb_truetype.h $source_path/geomap/include/stb/

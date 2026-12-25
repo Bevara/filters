@@ -385,3 +385,6 @@
 [submodule "lunasvg"]
 	path = lunasvg
 	url = https://github.com/Bevara/lunasvg.git
+[submodule "geomap"]
+	path = geomap
+	url = https://github.com/Bevara/geomap.git

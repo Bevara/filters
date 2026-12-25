@@ -72,6 +72,7 @@ set(filters
   libpsd
   simpleimg
   mesh3d
+  geomap
   lunasvg
   libxcf
   libspeex
