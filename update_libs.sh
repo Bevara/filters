@@ -551,3 +551,8 @@ mkdir -p $source_path/libmupdf/include/jxrlib
 cp $source_path/libjxr/lib/libjpegxr.a $source_path/libmupdf/lib/ 2>/dev/null
 cp $source_path/libjxr/lib/libjxrglue.a $source_path/libmupdf/lib/ 2>/dev/null
 cp $source_path/libjxr/include/*.h $source_path/libmupdf/include/jxrlib/ 2>/dev/null
+
+echo "Updating headers for filter mesh3d"
+mkdir -p $source_path/mesh3d/include/cgltf $source_path/mesh3d/include/stb
+cp $source_path/third_parties/cgltf/cgltf.h $source_path/mesh3d/include/cgltf/
+cp $source_path/third_parties/stb/stb_image.h $source_path/mesh3d/include/stb/

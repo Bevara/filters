@@ -379,3 +379,6 @@
 [submodule "tileagg"]
 	path = tileagg
 	url = https://github.com/Bevara/tileagg.git
+[submodule "mesh3d"]
+	path = mesh3d
+	url = https://github.com/Bevara/mesh3d.git

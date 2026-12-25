@@ -71,6 +71,7 @@ set(filters
   libpgf
   libpsd
   simpleimg
+  mesh3d
   libxcf
   libspeex
   libg711
