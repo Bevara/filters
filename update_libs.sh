@@ -535,6 +535,15 @@ cp $source_path/third_parties/lunasvg/include/lunasvg.h $source_path/third_parti
 # the C++ library of these archives is std::_BV (see build_thirdparties.sh)
 sed 's/_LIBCPP_ABI_NAMESPACE __2/_LIBCPP_ABI_NAMESPACE _BV/' $source_path/third_parties/emsdk/upstream/emscripten/cache/sysroot/include/c++/v1/__config_site > $source_path/libcdr/include/__config_site
 
+echo "Updating lib for filter lunasvg"
+# (built with libcdr, on the same C++ library)
+for lib in liblunasvg libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/lunasvg/lib/
+done
+mkdir -p $source_path/lunasvg/include/lunasvg
+cp $source_path/third_parties/lunasvg/include/lunasvg.h $source_path/third_parties/lunasvg/plutovg/include/plutovg.h $source_path/lunasvg/include/lunasvg/ 2>/dev/null
+cp $source_path/libcdr/include/__config_site $source_path/lunasvg/include/__config_site
+
 echo "Updating lib for filter libmupdf"
 for lib in libmupdf libmupdf-third libruntime; do
   copy_lib $build_path/third_parties/mupdf $lib.a $source_path/libmupdf/lib/

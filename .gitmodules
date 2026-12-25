@@ -382,3 +382,6 @@
 [submodule "mesh3d"]
 	path = mesh3d
 	url = https://github.com/Bevara/mesh3d.git
+[submodule "lunasvg"]
+	path = lunasvg
+	url = https://github.com/Bevara/lunasvg.git
