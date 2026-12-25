@@ -100,6 +100,7 @@ set(filters
   flic
   libcdr
   prores
+  dnxhd
   libg722
   libhap
   libcineform

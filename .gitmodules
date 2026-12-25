@@ -406,3 +406,6 @@
 [submodule "dxf"]
 	path = dxf
 	url = https://github.com/Bevara/dxf.git
+[submodule "dnxhd"]
+	path = dnxhd
+	url = https://github.com/Bevara/dnxhd.git
