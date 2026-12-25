@@ -84,6 +84,7 @@ set(filters
   libg711
   libalac
   libfdkaac
+  libiamf
   libmpeghdec
   libvgmstream
   libwma

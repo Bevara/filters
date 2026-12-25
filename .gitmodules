@@ -409,3 +409,6 @@
 [submodule "dnxhd"]
 	path = dnxhd
 	url = https://github.com/Bevara/dnxhd.git
+[submodule "libiamf"]
+	path = libiamf
+	url = https://github.com/Bevara/libiamf.git
