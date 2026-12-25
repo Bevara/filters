@@ -391,3 +391,6 @@
 [submodule "mxfdmx"]
 	path = mxfdmx
 	url = https://github.com/Bevara/mxfdmx.git
+[submodule "nifti"]
+	path = nifti
+	url = https://github.com/Bevara/nifti.git
