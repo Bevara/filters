@@ -400,3 +400,6 @@
 [submodule "scigrid"]
 	path = scigrid
 	url = https://github.com/Bevara/scigrid.git
+[submodule "verovio"]
+	path = verovio
+	url = https://github.com/Bevara/verovio.git

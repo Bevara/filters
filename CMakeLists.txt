@@ -73,6 +73,7 @@ set(filters
   simpleimg
   mesh3d
   nifti
+  verovio
   geomap
   grib
   scigrid
