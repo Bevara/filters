@@ -83,6 +83,7 @@ set(filters
   libvgmstream
   libwma
   rmdmx
+  mxfdmx
   dashin
   tileagg
   mpegdmx
