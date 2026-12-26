@@ -77,6 +77,7 @@ set(filters
   gpcc
   gsplat
   wsi
+  ecad
   geomap
   dxf
   grib

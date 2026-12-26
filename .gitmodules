@@ -421,3 +421,6 @@
 [submodule "wsi"]
 	path = wsi
 	url = https://github.com/Bevara/wsi.git
+[submodule "ecad"]
+	path = ecad
+	url = https://github.com/Bevara/ecad.git
