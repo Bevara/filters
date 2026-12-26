@@ -76,6 +76,7 @@ set(filters
   verovio
   gpcc
   vpcc
+  webifc
   gsplat
   wsi
   ecad

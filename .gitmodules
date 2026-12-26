@@ -430,3 +430,6 @@
 [submodule "ffmpeg-eac3"]
 	path = ffmpeg-eac3
 	url = https://github.com/Bevara/ffmpeg-eac3.git
+[submodule "webifc"]
+	path = webifc
+	url = https://github.com/Bevara/webifc.git

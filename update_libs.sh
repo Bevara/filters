@@ -644,3 +644,19 @@ cp $source_path/libjxr/lib/*.a $source_path/openjpeg/lib/libopenjp2.a $source_pa
 cp $source_path/libjxr/include/*.h $source_path/wsi/include/jxr/
 cp $source_path/openjpeg/include/openjpeg.h $source_path/openjpeg/include/opj_config.h $source_path/openjpeg/include/opj_stdint.h $source_path/wsi/include/openjpeg/
 cp $source_path/libjpeg/include/jconfig.h $source_path/libjpeg/include/jmorecfg.h $source_path/libjpeg/include/jpeglib.h $source_path/libjpeg/include/jerror.h $source_path/wsi/include/jpeg/
+
+echo "Updating lib for filter webifc"
+# (the runtime is that of libcdr, on the same C++ library)
+copy_lib $build_path/third_parties/web-ifc libwebifc.a $source_path/webifc/lib/
+for lib in libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/webifc/lib/
+done
+# the headers that ifc_decode.cpp reads, and no other
+mkdir -p $source_path/webifc/include/webifc
+for dir in $source_path/third_parties/web-ifc/src/cpp $build_path/third_parties/web-ifc/_deps/glm-src $build_path/third_parties/web-ifc/_deps/fastfloat-src/include \
+           $build_path/third_parties/web-ifc/_deps/earcut-src/include $build_path/third_parties/web-ifc/_deps/spdlog-src/include $build_path/third_parties/web-ifc/_deps/unordered_dense-src/include; do
+  (cd $source_path/webifc/include/webifc && find . -type f) | while read -r file; do
+    [ -f $dir/$file ] && cp $dir/$file $source_path/webifc/include/webifc/$file
+  done
+done
+cp $source_path/libcdr/include/__config_site $source_path/webifc/include/__config_site
