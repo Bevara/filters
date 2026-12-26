@@ -294,8 +294,7 @@ copy_lib $build_path/third_parties/jbig libjbig.a $source_path/libjbig/lib/
 echo "Updating lib for filter libjbig2"
 copy_lib $build_path/third_parties/jbig2dec libjbig2dec.a $source_path/libjbig2/lib/
 
-echo "Updating lib for filter libicns"
-copy_lib $build_path/third_parties/libicns libicns.a $source_path/libicns/lib/
+# libicns reads the container itself since 1.1.0 and hands PNG and JPEG 2000 icons over: no library.
 
 echo "Updating lib for filter librecoil"
 # build_thirdparties.sh compiles recoil.c straight into $build_path/recoil
