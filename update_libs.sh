@@ -621,3 +621,11 @@ cp $source_path/third_parties/mpeg-pcc-tmc13/tmc3/*.h $source_path/third_parties
 mkdir -p $source_path/gpcc/include/tmc13/dependencies/schroedinger
 cp $source_path/third_parties/mpeg-pcc-tmc13/dependencies/schroedinger/*.h $source_path/gpcc/include/tmc13/dependencies/schroedinger/
 cp $source_path/libcdr/include/__config_site $source_path/gpcc/include/__config_site
+
+echo "Updating lib for filter wsi"
+# what the filters libjxr, openjpeg and libjpeg have, unmodified
+mkdir -p $source_path/wsi/lib $source_path/wsi/include/jxr $source_path/wsi/include/openjpeg $source_path/wsi/include/jpeg
+cp $source_path/libjxr/lib/*.a $source_path/openjpeg/lib/libopenjp2.a $source_path/libjpeg/lib/libjpeg.a $source_path/wsi/lib/
+cp $source_path/libjxr/include/*.h $source_path/wsi/include/jxr/
+cp $source_path/openjpeg/include/openjpeg.h $source_path/openjpeg/include/opj_config.h $source_path/openjpeg/include/opj_stdint.h $source_path/wsi/include/openjpeg/
+cp $source_path/libjpeg/include/jconfig.h $source_path/libjpeg/include/jmorecfg.h $source_path/libjpeg/include/jpeglib.h $source_path/libjpeg/include/jerror.h $source_path/wsi/include/jpeg/

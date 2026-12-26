@@ -76,6 +76,7 @@ set(filters
   verovio
   gpcc
   gsplat
+  wsi
   geomap
   dxf
   grib

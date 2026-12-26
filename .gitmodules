@@ -418,3 +418,6 @@
 [submodule "gsplat"]
 	path = gsplat
 	url = https://github.com/Bevara/gsplat.git
+[submodule "wsi"]
+	path = wsi
+	url = https://github.com/Bevara/wsi.git
