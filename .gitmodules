@@ -433,3 +433,6 @@
 [submodule "webifc"]
 	path = webifc
 	url = https://github.com/Bevara/webifc.git
+[submodule "subtitles"]
+	path = subtitles
+	url = https://github.com/Bevara/subtitles.git
