@@ -442,3 +442,6 @@
 [submodule "openvdb"]
 	path = openvdb
 	url = https://github.com/Bevara/openvdb.git
+[submodule "libhdf5"]
+	path = libhdf5
+	url = https://github.com/Bevara/libhdf5.git

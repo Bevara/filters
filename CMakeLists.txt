@@ -87,6 +87,7 @@ set(filters
   dxf
   grib
   scigrid
+  libhdf5
   lunasvg
   libxcf
   libspeex
