@@ -570,12 +570,18 @@ cp $source_path/libjxr/lib/libjpegxr.a $source_path/libmupdf/lib/ 2>/dev/null
 cp $source_path/libjxr/lib/libjxrglue.a $source_path/libmupdf/lib/ 2>/dev/null
 cp $source_path/libjxr/include/*.h $source_path/libmupdf/include/jxrlib/ 2>/dev/null
 
-echo "Updating headers for filter mesh3d"
-mkdir -p $source_path/mesh3d/include/cgltf $source_path/mesh3d/include/stb
-cp $source_path/third_parties/cgltf/cgltf.h $source_path/mesh3d/include/cgltf/
-cp $source_path/third_parties/stb/stb_image.h $source_path/mesh3d/include/stb/
-mkdir -p $source_path/mesh3d/include/ufbx
-cp $source_path/third_parties/ufbx/ufbx.[ch] $source_path/mesh3d/include/ufbx/
+echo "Updating headers for the filters that read 3D models"
+mkdir -p $source_path/meshgltf/include/cgltf $source_path/meshfbx/include/ufbx
+cp $source_path/third_parties/cgltf/cgltf.h $source_path/meshgltf/include/cgltf/
+cp $source_path/third_parties/ufbx/ufbx.[ch] $source_path/meshfbx/include/ufbx/
+for f in meshgltf meshfbx meshusd mesh3mf; do
+    mkdir -p $source_path/$f/include/stb
+    cp $source_path/third_parties/stb/stb_image.h $source_path/$f/include/stb/
+done
+# what they share with the filter that draws
+for f in meshgltf meshfbx meshusd mesh3mf meshscan meshcif; do
+    cp $source_path/mesh3d/{mesh.h,mesh_core.c,mesh_chunk.c} $source_path/$f/
+done
 
 echo "Updating headers for filter geomap"
 mkdir -p $source_path/geomap/include/stb

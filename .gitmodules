@@ -445,3 +445,21 @@
 [submodule "libhdf5"]
 	path = libhdf5
 	url = https://github.com/Bevara/libhdf5.git
+[submodule "meshgltf"]
+	path = meshgltf
+	url = https://github.com/Bevara/meshgltf.git
+[submodule "meshfbx"]
+	path = meshfbx
+	url = https://github.com/Bevara/meshfbx.git
+[submodule "meshusd"]
+	path = meshusd
+	url = https://github.com/Bevara/meshusd.git
+[submodule "mesh3mf"]
+	path = mesh3mf
+	url = https://github.com/Bevara/mesh3mf.git
+[submodule "meshscan"]
+	path = meshscan
+	url = https://github.com/Bevara/meshscan.git
+[submodule "meshcif"]
+	path = meshcif
+	url = https://github.com/Bevara/meshcif.git

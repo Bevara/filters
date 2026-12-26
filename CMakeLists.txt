@@ -72,6 +72,12 @@ set(filters
   libpsd
   simpleimg
   mesh3d
+  meshgltf
+  meshfbx
+  meshusd
+  mesh3mf
+  meshscan
+  meshcif
   nifti
   verovio
   gpcc
