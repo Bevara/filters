@@ -623,11 +623,8 @@ cp $source_path/third_parties/lunasvg/include/lunasvg.h $source_path/third_parti
 cp $source_path/libcdr/include/__config_site $source_path/verovio/include/__config_site
 cp $verovio_src/data/fonts/{Leipzig,Bravura}{.woff2,_metadata.json} $verovio_src/data/fonts/Tinos-*.woff2 $verovio_src/data/tuning-glyphnames.json $source_path/verovio/fonts/
 
-echo "Updating libs for filter libiamf"
+echo "Updating lib for filter libiamf"
 copy_lib $build_path/third_parties/libiamf libiamf.a $source_path/libiamf/lib/
-copy_lib $build_path/third_parties/opus libopus.a $source_path/libiamf/lib/
-copy_lib $build_path/third_parties/fdk-aac libfdk-aac.a $source_path/libiamf/lib/
-copy_lib $build_path/third_parties/flac libFLAC.a $source_path/libiamf/lib/
 
 echo "Updating lib for filter gpcc"
 # (the runtime is that of libcdr, on the same C++ library)
