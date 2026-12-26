@@ -475,3 +475,9 @@
 [submodule "yuvrgb"]
 	path = yuvrgb
 	url = https://github.com/Bevara/yuvrgb.git
+[submodule "comiczip"]
+	path = comiczip
+	url = https://github.com/Bevara/comiczip.git
+[submodule "comic7z"]
+	path = comic7z
+	url = https://github.com/Bevara/comic7z.git

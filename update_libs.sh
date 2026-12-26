@@ -133,10 +133,15 @@ copy_lib $build_path/third_parties/openh264 libopenh264dec.a $source_path/openh2
 echo "Updating lib for filter libarchive"
 copy_lib $build_path/third_parties/libarchive libarchive.a $source_path/libarchive/lib/
 copy_lib $build_path/third_parties/unarr libunarr.a $source_path/libarchive/lib/
-copy_lib $build_path/third_parties/xz liblzma.a $source_path/libarchive/lib/
 mkdir -p $source_path/libarchive/include/libarchive $source_path/libarchive/include/unarr
 cp $source_path/third_parties/libarchive/libarchive/archive.h $source_path/third_parties/libarchive/libarchive/archive_entry.h $source_path/libarchive/include/libarchive/ 2>/dev/null
 cp $build_path/third_parties/unarr/unarr.h $source_path/libarchive/include/unarr/ 2>/dev/null
+
+echo "Updating lib for filter comic7z"
+copy_lib $build_path/third_parties/libarchive libarchive.a $source_path/comic7z/lib/
+copy_lib $build_path/third_parties/xz liblzma.a $source_path/comic7z/lib/
+mkdir -p $source_path/comic7z/include/libarchive
+cp $source_path/third_parties/libarchive/libarchive/archive.h $source_path/third_parties/libarchive/libarchive/archive_entry.h $source_path/comic7z/include/libarchive/ 2>/dev/null
 
 # Note: qdbmp, rfpcm, bifsdec, avidmx, webmdmx and avif deliberately have no
 # entry here - their CMakeLists.txt link no prebuilt static lib at all

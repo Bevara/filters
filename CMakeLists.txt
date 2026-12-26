@@ -149,6 +149,8 @@ set(filters
   dicom
   greywin
   libarchive
+  comiczip
+  comic7z
   edge264
   openh264
   rgbyuv
