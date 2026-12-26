@@ -218,6 +218,11 @@ copy_lib $build_path/third_parties/libraw libraw.a $source_path/libraw/lib/
 
 echo "Updating lib for filter libtiff"
 copy_lib $build_path/third_parties/libtiff libtiff.a $source_path/libtiff/lib/
+# what the filter wsi has, unmodified
+mkdir -p $source_path/libtiff/include/jpeg
+cp $source_path/wsi/include/jpeg/*.h $source_path/libtiff/include/jpeg/
+cp $source_path/wsi/lib/libjpeg.a $source_path/wsi/lib/libruntime.a $source_path/libtiff/lib/
+cp $source_path/wsi/zstddeclib.c $source_path/wsi/zstd.h $source_path/wsi/zstd_errors.h $source_path/libtiff/
 
 echo "Updating lib for filter libfaad"
 copy_lib $build_path/third_parties/libfaad libfaad.a $source_path/libfaad/lib/
