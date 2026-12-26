@@ -469,3 +469,9 @@
 [submodule "rfnalu"]
 	path = rfnalu
 	url = https://github.com/Bevara/rfnalu.git
+[submodule "heif"]
+	path = heif
+	url = https://github.com/Bevara/heif.git
+[submodule "yuvrgb"]
+	path = yuvrgb
+	url = https://github.com/Bevara/yuvrgb.git

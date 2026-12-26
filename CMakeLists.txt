@@ -11,6 +11,8 @@ set(filters
   libjxl
   libraw
   libheif
+  heif
+  yuvrgb
   libtiff
   openjpeg
   qdbmp
