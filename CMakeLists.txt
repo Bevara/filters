@@ -80,6 +80,7 @@ set(filters
   subtitles
   libadm
   gsplat
+  openvdb
   wsi
   ecad
   geomap
