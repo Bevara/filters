@@ -415,3 +415,6 @@
 [submodule "gpcc"]
 	path = gpcc
 	url = https://github.com/Bevara/gpcc.git
+[submodule "gsplat"]
+	path = gsplat
+	url = https://github.com/Bevara/gsplat.git

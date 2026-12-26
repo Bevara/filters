@@ -75,6 +75,7 @@ set(filters
   nifti
   verovio
   gpcc
+  gsplat
   geomap
   dxf
   grib
