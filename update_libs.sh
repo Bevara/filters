@@ -228,10 +228,10 @@ copy_lib $build_path/third_parties/libraw libraw.a $source_path/libraw/lib/
 
 echo "Updating lib for filter libtiff"
 copy_lib $build_path/third_parties/libtiff libtiff.a $source_path/libtiff/lib/
-# what the filter wsi has, unmodified
-mkdir -p $source_path/libtiff/include/jpeg
-cp $source_path/wsi/include/jpeg/*.h $source_path/libtiff/include/jpeg/
-cp $source_path/wsi/lib/libjpeg.a $source_path/wsi/lib/libruntime.a $source_path/libtiff/lib/
+# its private headers, for the JPEG codec of the filter, and the headers of libjpeg
+mkdir -p $source_path/libtiff/include/jpeg $source_path/libtiff/include/tiff/private
+cp $source_path/third_parties/libtiff/libtiff/tiffiop.h $source_path/third_parties/libtiff/libtiff/tif_dir.h $source_path/third_parties/libtiff/libtiff/tif_hash_set.h $build_path/third_parties/libtiff/libtiff/tif_config.h $source_path/libtiff/include/tiff/private/
+cp $source_path/libjpeg/include/jconfig.h $source_path/libjpeg/include/jmorecfg.h $source_path/libjpeg/include/jpeglib.h $source_path/libjpeg/include/jerror.h $source_path/libtiff/include/jpeg/
 cp $source_path/wsi/zstddeclib.c $source_path/wsi/zstd.h $source_path/wsi/zstd_errors.h $source_path/libtiff/
 
 echo "Updating lib for filter libfaad"
@@ -608,11 +608,9 @@ cp $hdf5_src/LICENSE $source_path/libhdf5/lib/LICENSE.hdf5
 cp $source_path/third_parties/libaec-1.1.6/LICENSE.txt $source_path/libhdf5/lib/LICENSE.libaec
 
 echo "Updating libs for filter grib"
-# the libopenjp2.a of openjpeg and the libaec.a of the HDF5 build, unmodified
-mkdir -p $source_path/grib/lib $source_path/grib/include/openjpeg $source_path/grib/include/libaec
-copy_lib $build_path/third_parties/openjpeg libopenjp2.a $source_path/grib/lib/
+# the libaec.a of the HDF5 build, unmodified
+mkdir -p $source_path/grib/lib $source_path/grib/include/libaec
 copy_lib $build_path/third_parties/libaec libaec.a $source_path/grib/lib/
-cp $source_path/openjpeg/include/openjpeg.h $source_path/openjpeg/include/opj_config.h $source_path/openjpeg/include/opj_stdint.h $source_path/grib/include/openjpeg/
 cp $source_path/third_parties/libaec-1.1.6/include/libaec.h $source_path/grib/include/libaec/
 
 echo "Updating lib for filter verovio"
@@ -653,14 +651,6 @@ mkdir -p $source_path/vpcc/include/libde265
 cp $source_path/third_parties/libde265/libde265/de265.h $source_path/vpcc/include/libde265/
 cp $build_path/third_parties/libde265-vpcc/libde265/de265-version.h $source_path/vpcc/include/libde265/
 cp $source_path/libcdr/include/__config_site $source_path/vpcc/include/__config_site
-
-echo "Updating lib for filter wsi"
-# what the filters libjxr, openjpeg and libjpeg have, unmodified
-mkdir -p $source_path/wsi/lib $source_path/wsi/include/jxr $source_path/wsi/include/openjpeg $source_path/wsi/include/jpeg
-cp $source_path/libjxr/lib/*.a $source_path/openjpeg/lib/libopenjp2.a $source_path/libjpeg/lib/libjpeg.a $source_path/wsi/lib/
-cp $source_path/libjxr/include/*.h $source_path/wsi/include/jxr/
-cp $source_path/openjpeg/include/openjpeg.h $source_path/openjpeg/include/opj_config.h $source_path/openjpeg/include/opj_stdint.h $source_path/wsi/include/openjpeg/
-cp $source_path/libjpeg/include/jconfig.h $source_path/libjpeg/include/jmorecfg.h $source_path/libjpeg/include/jpeglib.h $source_path/libjpeg/include/jerror.h $source_path/wsi/include/jpeg/
 
 echo "Updating lib for filter webifc"
 # (the runtime is that of libcdr, on the same C++ library)
