@@ -622,6 +622,17 @@ mkdir -p $source_path/gpcc/include/tmc13/dependencies/schroedinger
 cp $source_path/third_parties/mpeg-pcc-tmc13/dependencies/schroedinger/*.h $source_path/gpcc/include/tmc13/dependencies/schroedinger/
 cp $source_path/libcdr/include/__config_site $source_path/gpcc/include/__config_site
 
+echo "Updating lib for filter vpcc"
+# (the runtime is that of libcdr, on the same C++ library)
+copy_lib $build_path/third_parties/libde265-vpcc libde265.a $source_path/vpcc/lib/
+for lib in libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/vpcc/lib/
+done
+mkdir -p $source_path/vpcc/include/libde265
+cp $source_path/third_parties/libde265/libde265/de265.h $source_path/vpcc/include/libde265/
+cp $build_path/third_parties/libde265-vpcc/libde265/de265-version.h $source_path/vpcc/include/libde265/
+cp $source_path/libcdr/include/__config_site $source_path/vpcc/include/__config_site
+
 echo "Updating lib for filter wsi"
 # what the filters libjxr, openjpeg and libjpeg have, unmodified
 mkdir -p $source_path/wsi/lib $source_path/wsi/include/jxr $source_path/wsi/include/openjpeg $source_path/wsi/include/jpeg

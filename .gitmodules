@@ -424,3 +424,6 @@
 [submodule "ecad"]
 	path = ecad
 	url = https://github.com/Bevara/ecad.git
+[submodule "vpcc"]
+	path = vpcc
+	url = https://github.com/Bevara/vpcc.git
