@@ -463,3 +463,9 @@
 [submodule "meshcif"]
 	path = meshcif
 	url = https://github.com/Bevara/meshcif.git
+[submodule "mp4mx"]
+	path = mp4mx
+	url = https://github.com/Bevara/mp4mx.git
+[submodule "rfnalu"]
+	path = rfnalu
+	url = https://github.com/Bevara/rfnalu.git

@@ -74,12 +74,17 @@ copy_lib() {
     fi
 }
 
-# The ffmpeg-dmx block is commented out in build_thirdparties.sh, and
-# isobmff/CMakeLists.txt does not link these archives anyway.
-# echo "Updating libs for filter isobmff"
-# cp $build_path/third_parties/ffmpeg-dmx/libavcodec/libavcodec.a $source_path/isobmff/lib/
-# cp $build_path/third_parties/ffmpeg-dmx/libavformat/libavformat.a $source_path/isobmff/lib/
-# cp $build_path/third_parties/ffmpeg-dmx/libavutil/libavutil.a $source_path/isobmff/lib/
+echo "Updating the files that the MP4 filters share"
+# isobmff reads the files, mp4mx writes them, rfnalu frames H.264, H.265 and H.266
+for f in $source_path/isobmff/*.c; do
+    if [ -f "$source_path/mp4mx/$(basename "$f")" ]; then
+        cp "$f" $source_path/mp4mx/
+    fi
+done
+for f in av_parsers avc_ext bitstream; do
+    cp $source_path/isobmff/$f.c $source_path/rfnalu/
+done
+cp $source_path/mp4mx/media_import.c $source_path/rfnalu/
 
 echo "Updating lib for filter liba52"
 cp $build_path/third_parties/liba52/liba52/.libs/liba52.a $source_path/liba52/lib/

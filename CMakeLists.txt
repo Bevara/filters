@@ -25,6 +25,8 @@ set(filters
   libmad
   vorbis
   isobmff
+  mp4mx
+  rfnalu
   theora
   ogg
   bifsdec
