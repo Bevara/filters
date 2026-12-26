@@ -660,3 +660,18 @@ for dir in $source_path/third_parties/web-ifc/src/cpp $build_path/third_parties/
   done
 done
 cp $source_path/libcdr/include/__config_site $source_path/webifc/include/__config_site
+
+echo "Updating lib for filter libadm"
+# (the runtime is that of libcdr, on the same C++ library)
+copy_lib $build_path/third_parties/libadm libadm.a $source_path/libadm/lib/
+copy_lib $build_path/third_parties/libear libear.a $source_path/libadm/lib/
+for lib in libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/libadm/lib/
+done
+# the headers that adm_render.cpp reads, and no other
+for dir in $source_path/third_parties/libadm/include $source_path/third_parties/libear/include $build_path/third_parties/libadm $build_path/third_parties/libear $(em-config CACHE)/sysroot/include; do
+  (cd $source_path/libadm/include/third && find . -type f) | while read -r file; do
+    [ -f $dir/$file ] && cp $dir/$file $source_path/libadm/include/third/$file
+  done
+done
+cp $source_path/libcdr/include/__config_site $source_path/libadm/include/__config_site

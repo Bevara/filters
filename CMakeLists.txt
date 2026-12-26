@@ -78,6 +78,7 @@ set(filters
   vpcc
   webifc
   subtitles
+  libadm
   gsplat
   wsi
   ecad
