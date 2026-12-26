@@ -160,6 +160,10 @@ cp $build_path/third_parties/isac/libisac.a $source_path/libisac/lib/
 # cp $build_path/third_parties/ffmpeg-g726/libavcodec/libavcodec.a $source_path/ffmpeg-g726/lib/
 # cp $build_path/third_parties/ffmpeg-g726/libavutil/libavutil.a $source_path/ffmpeg-g726/lib/
 
+# echo "Updating libs for filter ffmpeg-eac3"
+# cp $build_path/third_parties/ffmpeg-eac3/libavcodec/libavcodec.a $source_path/ffmpeg-eac3/lib/
+# cp $build_path/third_parties/ffmpeg-eac3/libavutil/libavutil.a $source_path/ffmpeg-eac3/lib/
+
 # echo "Updating libs for filter ffmpeg-ffv1"
 # cp $build_path/third_parties/ffmpeg-ffv1/libavcodec/libavcodec.a $source_path/ffmpeg-ffv1/lib/
 # cp $build_path/third_parties/ffmpeg-ffv1/libavfilter/libavfilter.a $source_path/ffmpeg-ffv1/lib/
