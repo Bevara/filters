@@ -609,3 +609,15 @@ copy_lib $build_path/third_parties/libiamf libiamf.a $source_path/libiamf/lib/
 copy_lib $build_path/third_parties/opus libopus.a $source_path/libiamf/lib/
 copy_lib $build_path/third_parties/fdk-aac libfdk-aac.a $source_path/libiamf/lib/
 copy_lib $build_path/third_parties/flac libFLAC.a $source_path/libiamf/lib/
+
+echo "Updating lib for filter gpcc"
+# (the runtime is that of libcdr, on the same C++ library)
+copy_lib $build_path/third_parties/tmc13 libtmc13dec.a $source_path/gpcc/lib/
+for lib in libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/gpcc/lib/
+done
+mkdir -p $source_path/gpcc/include/tmc13
+cp $source_path/third_parties/mpeg-pcc-tmc13/tmc3/*.h $source_path/third_parties/mpeg-pcc-tmc13/bevara/{TMC3Config.h,assert.h} $source_path/third_parties/mpeg-pcc-tmc13/dependencies/nanoflann/nanoflann.hpp $source_path/gpcc/include/tmc13/
+mkdir -p $source_path/gpcc/include/tmc13/dependencies/schroedinger
+cp $source_path/third_parties/mpeg-pcc-tmc13/dependencies/schroedinger/*.h $source_path/gpcc/include/tmc13/dependencies/schroedinger/
+cp $source_path/libcdr/include/__config_site $source_path/gpcc/include/__config_site

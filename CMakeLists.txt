@@ -74,6 +74,7 @@ set(filters
   mesh3d
   nifti
   verovio
+  gpcc
   geomap
   dxf
   grib
