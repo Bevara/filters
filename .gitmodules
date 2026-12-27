@@ -523,3 +523,6 @@
 [submodule "metafile"]
 	path = metafile
 	url = https://github.com/Bevara/metafile.git
+[submodule "meshstep"]
+	path = meshstep
+	url = https://github.com/Bevara/meshstep.git
