@@ -84,6 +84,9 @@ set(filters
   meshscan
   meshcif
   meshmol
+  meshcloud
+  meshoff
+  meshdae
   nifti
   verovio
   gpcc

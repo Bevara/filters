@@ -505,3 +505,12 @@
 [submodule "meshmol"]
 	path = meshmol
 	url = https://github.com/Bevara/meshmol.git
+[submodule "meshcloud"]
+	path = meshcloud
+	url = https://github.com/Bevara/meshcloud.git
+[submodule "meshoff"]
+	path = meshoff
+	url = https://github.com/Bevara/meshoff.git
+[submodule "meshdae"]
+	path = meshdae
+	url = https://github.com/Bevara/meshdae.git
