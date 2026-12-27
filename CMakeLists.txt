@@ -86,7 +86,7 @@ set(filters
   meshmol
   meshcloud
   meshoff
-  meshstep
+  meshstep meshiges
   meshdae
   nifti
   edf

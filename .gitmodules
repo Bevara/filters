@@ -526,3 +526,6 @@
 [submodule "meshstep"]
 	path = meshstep
 	url = https://github.com/Bevara/meshstep.git
+[submodule "meshiges"]
+	path = meshiges
+	url = https://github.com/Bevara/meshiges.git
