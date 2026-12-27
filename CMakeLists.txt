@@ -162,6 +162,7 @@ set(filters
   #ffmpeg-vc2
   ffmpeg-g726
   ffmpeg-eac3
+  ffmpeg-h264
   libx264
   libx265
   liblame

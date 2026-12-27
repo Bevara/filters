@@ -481,3 +481,6 @@
 [submodule "comic7z"]
 	path = comic7z
 	url = https://github.com/Bevara/comic7z.git
+[submodule "ffmpeg-h264"]
+	path = ffmpeg-h264
+	url = https://github.com/Bevara/ffmpeg-h264.git

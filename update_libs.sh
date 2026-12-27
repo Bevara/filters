@@ -174,6 +174,10 @@ cp $build_path/third_parties/isac/libisac.a $source_path/libisac/lib/
 # cp $build_path/third_parties/ffmpeg-eac3/libavcodec/libavcodec.a $source_path/ffmpeg-eac3/lib/
 # cp $build_path/third_parties/ffmpeg-eac3/libavutil/libavutil.a $source_path/ffmpeg-eac3/lib/
 
+# echo "Updating libs for filter ffmpeg-h264"
+# cp $build_path/third_parties/ffmpeg-h264/libavcodec/libavcodec.a $source_path/ffmpeg-h264/lib/
+# cp $build_path/third_parties/ffmpeg-h264/libavutil/libavutil.a $source_path/ffmpeg-h264/lib/
+
 # echo "Updating libs for filter ffmpeg-ffv1"
 # cp $build_path/third_parties/ffmpeg-ffv1/libavcodec/libavcodec.a $source_path/ffmpeg-ffv1/lib/
 # cp $build_path/third_parties/ffmpeg-ffv1/libavfilter/libavfilter.a $source_path/ffmpeg-ffv1/lib/
@@ -208,7 +212,15 @@ copy_lib $build_path/third_parties/libaom libaom.a $source_path/libaom/lib/
 copy_lib $build_path/third_parties/libaom libaom_version.a $source_path/libaom/lib/
 
 echo "Updating lib for filter libde265"
-copy_lib $build_path/third_parties/libde265 libde265.a $source_path/libde265/lib/
+# (the runtime is that of libcdr, on the same C++ library)
+copy_lib $build_path/third_parties/libde265-vpcc libde265.a $source_path/libde265/lib/
+for lib in libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
+  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/libde265/lib/
+done
+mkdir -p $source_path/libde265/include/libde265
+cp $source_path/third_parties/libde265/libde265/de265.h $source_path/libde265/include/libde265/
+cp $build_path/third_parties/libde265-vpcc/libde265/de265-version.h $source_path/libde265/include/libde265/
+cp $source_path/libcdr/include/__config_site $source_path/libde265/include/__config_site
 
 echo "Updating lib for filter libdav2d"
 copy_lib $build_path/third_parties/dav2d libdav2d.a $source_path/libdav2d/lib/
@@ -379,10 +391,6 @@ done
 cp $source_path/third_parties/LCEVCdec/src/api/include/LCEVC/lcevc_dec.h $source_path/liblcevc/include/LCEVC/
 cp $source_path/third_parties/LCEVCdec/include/LCEVC/api_defs.h $source_path/liblcevc/include/LCEVC/
 cp $source_path/third_parties/LCEVCdec/src/extract/include/LCEVC/extract/extract.h $source_path/liblcevc/include/LCEVC/extract/
-# ffmpeg-lcevc: built by hand (see build_thirdparties.sh); its public headers
-# come from "make install-headers", not from the source tree
-# cp $build_path/third_parties/ffmpeg-lcevc/libavcodec/libavcodec.a $source_path/liblcevc/lib/
-# cp $build_path/third_parties/ffmpeg-lcevc/libavutil/libavutil.a $source_path/liblcevc/lib/
 
 echo "Updating lib for filter libuavs3d"
 copy_lib $build_path/third_parties/uavs3d/source libuavs3d.a $source_path/libuavs3d/lib/
@@ -640,17 +648,6 @@ cp $source_path/third_parties/mpeg-pcc-tmc13/tmc3/*.h $source_path/third_parties
 mkdir -p $source_path/gpcc/include/tmc13/dependencies/schroedinger
 cp $source_path/third_parties/mpeg-pcc-tmc13/dependencies/schroedinger/*.h $source_path/gpcc/include/tmc13/dependencies/schroedinger/
 cp $source_path/libcdr/include/__config_site $source_path/gpcc/include/__config_site
-
-echo "Updating lib for filter vpcc"
-# (the runtime is that of libcdr, on the same C++ library)
-copy_lib $build_path/third_parties/libde265-vpcc libde265.a $source_path/vpcc/lib/
-for lib in libruntime libc++-legacyexcept libc++abi-legacyexcept libunwind-legacyexcept; do
-  copy_lib $build_path/third_parties/libcdr $lib.a $source_path/vpcc/lib/
-done
-mkdir -p $source_path/vpcc/include/libde265
-cp $source_path/third_parties/libde265/libde265/de265.h $source_path/vpcc/include/libde265/
-cp $build_path/third_parties/libde265-vpcc/libde265/de265-version.h $source_path/vpcc/include/libde265/
-cp $source_path/libcdr/include/__config_site $source_path/vpcc/include/__config_site
 
 echo "Updating lib for filter webifc"
 # (the runtime is that of libcdr, on the same C++ library)
