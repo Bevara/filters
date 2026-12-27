@@ -502,3 +502,6 @@
 [submodule "ffmpeg-wmapro"]
 	path = ffmpeg-wmapro
 	url = https://github.com/Bevara/ffmpeg-wmapro.git
+[submodule "meshmol"]
+	path = meshmol
+	url = https://github.com/Bevara/meshmol.git

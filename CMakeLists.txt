@@ -83,6 +83,7 @@ set(filters
   mesh3mf
   meshscan
   meshcif
+  meshmol
   nifti
   verovio
   gpcc
