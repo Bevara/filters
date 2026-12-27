@@ -74,18 +74,6 @@ copy_lib() {
     fi
 }
 
-echo "Updating the files that the MP4 filters share"
-# isobmff reads the files, mp4mx writes them, rfnalu frames H.264, H.265 and H.266
-for f in $source_path/isobmff/*.c; do
-    if [ -f "$source_path/mp4mx/$(basename "$f")" ]; then
-        cp "$f" $source_path/mp4mx/
-    fi
-done
-for f in av_parsers avc_ext bitstream; do
-    cp $source_path/isobmff/$f.c $source_path/rfnalu/
-done
-cp $source_path/mp4mx/media_import.c $source_path/rfnalu/
-
 echo "Updating lib for filter liba52"
 cp $build_path/third_parties/liba52/liba52/.libs/liba52.a $source_path/liba52/lib/
 
