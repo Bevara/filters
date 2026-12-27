@@ -514,3 +514,9 @@
 [submodule "meshdae"]
 	path = meshdae
 	url = https://github.com/Bevara/meshdae.git
+[submodule "edf"]
+	path = edf
+	url = https://github.com/Bevara/edf.git
+[submodule "segy"]
+	path = segy
+	url = https://github.com/Bevara/segy.git

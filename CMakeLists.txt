@@ -88,6 +88,8 @@ set(filters
   meshoff
   meshdae
   nifti
+  edf
+  segy
   verovio
   gpcc
   vpcc
