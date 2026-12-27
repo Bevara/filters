@@ -166,6 +166,18 @@ cp $build_path/third_parties/isac/libisac.a $source_path/libisac/lib/
 # cp $build_path/third_parties/ffmpeg-truehd/libavcodec/libavcodec.a $source_path/ffmpeg-truehd/lib/
 # cp $build_path/third_parties/ffmpeg-truehd/libavutil/libavutil.a $source_path/ffmpeg-truehd/lib/
 
+# echo "Updating libs for filter ffmpeg-vc1"
+# cp $build_path/third_parties/ffmpeg-vc1/libavcodec/libavcodec.a $source_path/ffmpeg-vc1/lib/
+# cp $build_path/third_parties/ffmpeg-vc1/libavutil/libavutil.a $source_path/ffmpeg-vc1/lib/
+
+# echo "Updating libs for filter ffmpeg-msmpeg4"
+# cp $build_path/third_parties/ffmpeg-msmpeg4/libavcodec/libavcodec.a $source_path/ffmpeg-msmpeg4/lib/
+# cp $build_path/third_parties/ffmpeg-msmpeg4/libavutil/libavutil.a $source_path/ffmpeg-msmpeg4/lib/
+
+# echo "Updating libs for filter ffmpeg-wmapro"
+# cp $build_path/third_parties/ffmpeg-wmapro/libavcodec/libavcodec.a $source_path/ffmpeg-wmapro/lib/
+# cp $build_path/third_parties/ffmpeg-wmapro/libavutil/libavutil.a $source_path/ffmpeg-wmapro/lib/
+
 # echo "Updating libs for filter ffmpeg-h264"
 # cp $build_path/third_parties/ffmpeg-h264/libavcodec/libavcodec.a $source_path/ffmpeg-h264/lib/
 # cp $build_path/third_parties/ffmpeg-h264/libavutil/libavutil.a $source_path/ffmpeg-h264/lib/

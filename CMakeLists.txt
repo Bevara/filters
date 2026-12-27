@@ -47,6 +47,7 @@ set(filters
   libaom
   libdav2d
   webmdmx
+  asfdmx
   avif
   libvpx
   poppler
@@ -164,6 +165,9 @@ set(filters
   ffmpeg-g726
   ffmpeg-eac3
   ffmpeg-truehd
+  ffmpeg-vc1
+  ffmpeg-msmpeg4
+  ffmpeg-wmapro
   ffmpeg-h264
   libx264
   libx265

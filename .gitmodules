@@ -490,3 +490,15 @@
 [submodule "ffmpeg-truehd"]
 	path = ffmpeg-truehd
 	url = https://github.com/Bevara/ffmpeg-truehd.git
+[submodule "asfdmx"]
+	path = asfdmx
+	url = https://github.com/Bevara/asfdmx.git
+[submodule "ffmpeg-vc1"]
+	path = ffmpeg-vc1
+	url = https://github.com/Bevara/ffmpeg-vc1.git
+[submodule "ffmpeg-msmpeg4"]
+	path = ffmpeg-msmpeg4
+	url = https://github.com/Bevara/ffmpeg-msmpeg4.git
+[submodule "ffmpeg-wmapro"]
+	path = ffmpeg-wmapro
+	url = https://github.com/Bevara/ffmpeg-wmapro.git
