@@ -106,6 +106,7 @@ set(filters
   scigrid
   libhdf5
   lunasvg
+  metafile
   lottie
   libxcf
   libspeex

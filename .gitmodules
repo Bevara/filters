@@ -520,3 +520,6 @@
 [submodule "segy"]
 	path = segy
 	url = https://github.com/Bevara/segy.git
+[submodule "metafile"]
+	path = metafile
+	url = https://github.com/Bevara/metafile.git
