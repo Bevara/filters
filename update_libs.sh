@@ -162,6 +162,10 @@ cp $build_path/third_parties/isac/libisac.a $source_path/libisac/lib/
 # cp $build_path/third_parties/ffmpeg-eac3/libavcodec/libavcodec.a $source_path/ffmpeg-eac3/lib/
 # cp $build_path/third_parties/ffmpeg-eac3/libavutil/libavutil.a $source_path/ffmpeg-eac3/lib/
 
+# echo "Updating libs for filter ffmpeg-truehd"
+# cp $build_path/third_parties/ffmpeg-truehd/libavcodec/libavcodec.a $source_path/ffmpeg-truehd/lib/
+# cp $build_path/third_parties/ffmpeg-truehd/libavutil/libavutil.a $source_path/ffmpeg-truehd/lib/
+
 # echo "Updating libs for filter ffmpeg-h264"
 # cp $build_path/third_parties/ffmpeg-h264/libavcodec/libavcodec.a $source_path/ffmpeg-h264/lib/
 # cp $build_path/third_parties/ffmpeg-h264/libavutil/libavutil.a $source_path/ffmpeg-h264/lib/

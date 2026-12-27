@@ -163,6 +163,7 @@ set(filters
   #ffmpeg-vc2
   ffmpeg-g726
   ffmpeg-eac3
+  ffmpeg-truehd
   ffmpeg-h264
   libx264
   libx265

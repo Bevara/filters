@@ -487,3 +487,6 @@
 [submodule "lottie"]
 	path = lottie
 	url = https://github.com/Bevara/lottie.git
+[submodule "ffmpeg-truehd"]
+	path = ffmpeg-truehd
+	url = https://github.com/Bevara/ffmpeg-truehd.git
