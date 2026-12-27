@@ -484,3 +484,6 @@
 [submodule "ffmpeg-h264"]
 	path = ffmpeg-h264
 	url = https://github.com/Bevara/ffmpeg-h264.git
+[submodule "lottie"]
+	path = lottie
+	url = https://github.com/Bevara/lottie.git

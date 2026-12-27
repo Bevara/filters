@@ -667,3 +667,8 @@ for dir in $source_path/third_parties/libadm/include $source_path/third_parties/
   done
 done
 cp $source_path/libcdr/include/__config_site $source_path/libadm/include/__config_site
+
+echo "Updating lib for filter lottie"
+copy_lib $build_path/third_parties/thorvg libthorvg.a $source_path/lottie/lib/
+mkdir -p $source_path/lottie/include/thorvg
+cp $source_path/third_parties/thorvg/inc/thorvg.h $source_path/lottie/include/thorvg/ 2>/dev/null

@@ -99,6 +99,7 @@ set(filters
   scigrid
   libhdf5
   lunasvg
+  lottie
   libxcf
   libspeex
   libg711
