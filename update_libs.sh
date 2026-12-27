@@ -76,6 +76,7 @@ cp $build_path/third_parties/liba52/liba52/.libs/liba52.a $source_path/liba52/li
 
 echo "Updating lib for filter libjpeg"
 cp $build_path/third_parties/libjpeg/.libs/libjpeg.a $source_path/libjpeg/lib/
+cp $build_path/third_parties/libjpeg/.libs/libjpeg.a $source_path/libjpegenc/lib/
 
 
 echo "Updating lib for filter libjxl"

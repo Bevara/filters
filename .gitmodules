@@ -529,3 +529,6 @@
 [submodule "meshiges"]
 	path = meshiges
 	url = https://github.com/Bevara/meshiges.git
+[submodule "libjpegenc"]
+	path = libjpegenc
+	url = https://github.com/Bevara/libjpegenc.git

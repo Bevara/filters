@@ -182,6 +182,7 @@ set(filters
   liblame
   libfaac
   libopusenc
+  libjpegenc
 )
 
 foreach(filter ${filters})
