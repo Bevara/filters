@@ -35,10 +35,7 @@ fi
 
 # echo "Updating libs for filter ffmpeg-h26x"
 # cp $build_path/third_parties/ffmpeg-h26x/libavcodec/libavcodec.a $source_path/ffmpeg-h26x/lib/
-# cp $build_path/third_parties/ffmpeg-h26x/libavfilter/libavfilter.a $source_path/ffmpeg-h26x/lib/
-# cp $build_path/third_parties/ffmpeg-h26x/libavformat/libavformat.a $source_path/ffmpeg-h26x/lib/
 # cp $build_path/third_parties/ffmpeg-h26x/libavutil/libavutil.a $source_path/ffmpeg-h26x/lib/
-# cp $build_path/third_parties/ffmpeg-h26x/libswscale/libswscale.a $source_path/ffmpeg-h26x/lib/
 
 # echo "Updating libs for filter ffmpeg-x264"
 # cp $build_path/third_parties/ffmpeg-x264/libavcodec/libavcodec.a $source_path/ffmpeg-x264/lib/
@@ -184,10 +181,7 @@ cp $build_path/third_parties/isac/libisac.a $source_path/libisac/lib/
 
 # echo "Updating libs for filter ffmpeg-ffv1"
 # cp $build_path/third_parties/ffmpeg-ffv1/libavcodec/libavcodec.a $source_path/ffmpeg-ffv1/lib/
-# cp $build_path/third_parties/ffmpeg-ffv1/libavfilter/libavfilter.a $source_path/ffmpeg-ffv1/lib/
-# cp $build_path/third_parties/ffmpeg-ffv1/libavformat/libavformat.a $source_path/ffmpeg-ffv1/lib/
 # cp $build_path/third_parties/ffmpeg-ffv1/libavutil/libavutil.a $source_path/ffmpeg-ffv1/lib/
-# cp $build_path/third_parties/ffmpeg-ffv1/libswscale/libswscale.a $source_path/ffmpeg-ffv1/lib/
 
 echo "Updating lib for filter libx264 (native encoder, not ffmpeg-x264)"
 cp $build_path/third_parties/out/lib/libx264.a $source_path/libx264/lib/
