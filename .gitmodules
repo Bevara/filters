@@ -553,3 +553,9 @@
 [submodule "embroidery"]
 	path = embroidery
 	url = https://github.com/Bevara/embroidery.git
+[submodule "cine"]
+	path = cine
+	url = https://github.com/Bevara/cine.git
+[submodule "ser"]
+	path = ser
+	url = https://github.com/Bevara/ser.git

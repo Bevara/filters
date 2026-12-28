@@ -88,6 +88,8 @@ set(filters
   meshoff
   meshgcode
   embroidery
+  cine
+  ser
   meshdraco
   meshopt
   meshstep meshiges
