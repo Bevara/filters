@@ -86,6 +86,8 @@ set(filters
   meshmol
   meshcloud
   meshoff
+  meshgcode
+  embroidery
   meshdraco
   meshopt
   meshstep meshiges
