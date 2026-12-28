@@ -541,3 +541,6 @@
 [submodule "apv"]
 	path = apv
 	url = https://github.com/Bevara/apv.git
+[submodule "proresraw"]
+	path = proresraw
+	url = https://github.com/Bevara/proresraw.git
