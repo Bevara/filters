@@ -559,3 +559,9 @@
 [submodule "ser"]
 	path = ser
 	url = https://github.com/Bevara/ser.git
+[submodule "pgs"]
+	path = pgs
+	url = https://github.com/Bevara/pgs.git
+[submodule "vobsub"]
+	path = vobsub
+	url = https://github.com/Bevara/vobsub.git

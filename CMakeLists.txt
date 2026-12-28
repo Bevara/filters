@@ -90,6 +90,8 @@ set(filters
   embroidery
   cine
   ser
+  pgs
+  vobsub
   meshdraco
   meshopt
   meshstep meshiges
