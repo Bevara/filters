@@ -134,6 +134,7 @@ set(filters
   libcdr
   prores
   dnxhd
+  apv
   libg722
   libhap
   libcineform

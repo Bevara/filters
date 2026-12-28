@@ -538,3 +538,6 @@
 [submodule "meshopt"]
 	path = meshopt
 	url = https://github.com/Bevara/meshopt.git
+[submodule "apv"]
+	path = apv
+	url = https://github.com/Bevara/apv.git

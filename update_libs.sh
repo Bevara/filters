@@ -695,3 +695,7 @@ done
 echo "Updating lib for filter meshopt"
 copy_lib $build_path/third_parties/meshoptimizer libmeshoptimizer.a $source_path/meshopt/lib/
 cp $source_path/third_parties/meshoptimizer/src/meshoptimizer.h $source_path/meshopt/include/ 2>/dev/null
+
+echo "Updating lib for filter apv"
+copy_lib $build_path/third_parties/openapv liboapv.a $source_path/apv/lib/
+cp $source_path/third_parties/openapv/inc/oapv.h $source_path/apv/include/
