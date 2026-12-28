@@ -574,3 +574,6 @@
 [submodule "relief"]
 	path = relief
 	url = https://github.com/Bevara/relief.git
+[submodule "dwg"]
+	path = dwg
+	url = https://github.com/Bevara/dwg.git

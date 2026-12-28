@@ -94,6 +94,7 @@ set(filters
   vobsub
   mseed
   flatgeobuf
+  dwg
   relief
   meshdraco
   meshopt
