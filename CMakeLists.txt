@@ -92,6 +92,9 @@ set(filters
   ser
   pgs
   vobsub
+  mseed
+  flatgeobuf
+  relief
   meshdraco
   meshopt
   meshstep meshiges

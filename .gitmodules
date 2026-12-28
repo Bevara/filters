@@ -565,3 +565,12 @@
 [submodule "vobsub"]
 	path = vobsub
 	url = https://github.com/Bevara/vobsub.git
+[submodule "mseed"]
+	path = mseed
+	url = https://github.com/Bevara/mseed.git
+[submodule "flatgeobuf"]
+	path = flatgeobuf
+	url = https://github.com/Bevara/flatgeobuf.git
+[submodule "relief"]
+	path = relief
+	url = https://github.com/Bevara/relief.git
