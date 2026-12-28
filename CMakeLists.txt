@@ -164,6 +164,7 @@ set(filters
   greywin
   libarchive
   comiczip
+  kra
   comic7z
   edge264
   openh264

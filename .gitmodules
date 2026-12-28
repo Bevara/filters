@@ -544,3 +544,6 @@
 [submodule "proresraw"]
 	path = proresraw
 	url = https://github.com/Bevara/proresraw.git
+[submodule "kra"]
+	path = kra
+	url = https://github.com/Bevara/kra.git
