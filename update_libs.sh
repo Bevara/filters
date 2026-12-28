@@ -683,3 +683,15 @@ echo "Updating lib for filter lottie"
 copy_lib $build_path/third_parties/thorvg libthorvg.a $source_path/lottie/lib/
 mkdir -p $source_path/lottie/include/thorvg
 cp $source_path/third_parties/thorvg/inc/thorvg.h $source_path/lottie/include/thorvg/ 2>/dev/null
+
+echo "Updating lib for filter meshdraco"
+copy_lib $build_path/third_parties/draco libdraco.a $source_path/meshdraco/lib/
+mkdir -p $source_path/meshdraco/include/draco
+cp $build_path/third_parties/draco/draco/draco_features.h $source_path/meshdraco/include/draco/ 2>/dev/null
+for dir in attributes compression core mesh metadata point_cloud; do
+  (cd $source_path/third_parties/draco/src/draco && find $dir -name '*.h' | grep -vE '_test|encode|test_utils' | cpio -pdmu --quiet $source_path/meshdraco/include/draco/) 2>/dev/null
+done
+
+echo "Updating lib for filter meshopt"
+copy_lib $build_path/third_parties/meshoptimizer libmeshoptimizer.a $source_path/meshopt/lib/
+cp $source_path/third_parties/meshoptimizer/src/meshoptimizer.h $source_path/meshopt/include/ 2>/dev/null

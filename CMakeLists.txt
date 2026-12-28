@@ -86,6 +86,8 @@ set(filters
   meshmol
   meshcloud
   meshoff
+  meshdraco
+  meshopt
   meshstep meshiges
   meshdae
   nifti

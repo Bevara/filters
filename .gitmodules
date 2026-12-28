@@ -532,3 +532,9 @@
 [submodule "libjpegenc"]
 	path = libjpegenc
 	url = https://github.com/Bevara/libjpegenc.git
+[submodule "meshdraco"]
+	path = meshdraco
+	url = https://github.com/Bevara/meshdraco.git
+[submodule "meshopt"]
+	path = meshopt
+	url = https://github.com/Bevara/meshopt.git
